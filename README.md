@@ -29,8 +29,6 @@ The brightest light isn't always the right one. A person asks, and a person deci
 
 Both birds were made with code in Blender. **Left:** a simple prompt. **Right:** the skills in this repository.
 
-**[Download the pelican](https://github.com/cfdgasman/ai-is-an-ocean/releases/download/v1.0/AI-is-an-ocean-pelican.blend)** (Blender 5.2 or newer, 67 MB). It is a model for still pictures and does not move. Press **F12** to draw the sunset picture.
-
 | | Simple prompt | With the skills |
 |---|---|---|
 | Body | Balls and tubes joined together | One body, built from the real parts of a pelican |
@@ -140,14 +138,7 @@ The plan was made for four minutes. The finished film is shorter, so parts of th
 
 I made 66 sea creatures for the film, and each one is its own Blender file: 30 fish, 12 sharks, rays and big swimmers, 12 octopuses, shells and crabs, 6 jellies, worms and anemones, and 6 creatures that show an idea from science.
 
-[![All 66 sea creatures with their names](creatures/All_sea_creatures.jpg)](https://github.com/cfdgasman/ai-is-an-ocean/releases/download/v1.0/AI-is-an-ocean-sea-creatures.zip)
-
-**[Download the sea creatures](https://github.com/cfdgasman/ai-is-an-ocean/releases/download/v1.0/AI-is-an-ocean-sea-creatures.zip)** (ZIP, 275 MB)
-
-- Open them in Blender 5.3 or newer. Unzip first.
-- Press **Space** to see a creature move, and **F12** to draw a picture. Almost all of them move by themselves.
-- To use one in your own scene: **File, Append**, choose the file, then **Collection**.
-- They have no bones, so new poses need extra work.
+![All 66 sea creatures with their names](creatures/All_sea_creatures.jpg)
 
 ## Skills and tools
 
